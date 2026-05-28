@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>5 PM — Before You / After You ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#040816;
+overflow-x:hidden;
+color:white;
+position:relative;
+}
+
+/* stars */
+
+.stars{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+overflow:hidden;
+z-index:0;
+}
+
+.star{
+position:absolute;
+background:white;
+border-radius:50%;
+opacity:0.7;
+animation:twinkle linear infinite;
+}
+
+@keyframes twinkle{
+
+0%,100%{
+opacity:0.2;
+transform:scale(1);
+}
+
+50%{
+opacity:1;
+transform:scale(1.8);
+}
+
+}
+
+/* floating lights */
+
+.light{
+position:fixed;
+bottom:-30px;
+font-size:14px;
+animation:floatUp linear forwards;
+pointer-events:none;
+z-index:1;
+opacity:0.8;
+}
+
+@keyframes floatUp{
+
+0%{
+transform:translateY(0) scale(1);
+opacity:0;
+}
+
+15%{
+opacity:0.8;
+}
+
+100%{
+transform:translateY(-110vh) scale(2);
+opacity:0;
+}
+
+}
+
+.container{
+max-width:1050px;
+margin:auto;
+padding:40px 18px 80px;
+position:relative;
+z-index:2;
+}
+
+/* hero */
+
+.hero{
+min-height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:50px 15px;
+}
+
+.time{
+letter-spacing:10px;
+font-size:0.85rem;
+opacity:0.65;
+margin-bottom:24px;
+}
+
+.hero h1{
+
+font-size:clamp(3rem,9vw,7rem);
+line-height:1.08;
+margin-bottom:30px;
+
+background:linear-gradient(to right,#ffd7e5,#ffffff,#ffc7dc);
+
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+
+}
+
+.hero p{
+max-width:850px;
+line-height:2.7;
+font-size:1.05rem;
+opacity:0.95;
+}
+
+/* comparison */
+
+.compare{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+padding:45px 35px;
+border-radius:35px;
+
+background:rgba(255,255,255,0.05);
+
+border:1px solid rgba(255,255,255,0.08);
+
+backdrop-filter:blur(18px);
+
+box-shadow:0 10px 40px rgba(0,0,0,0.35);
+}
+
+.card h2{
+margin-bottom:28px;
+font-size:2rem;
+color:#ffd6e7;
+text-align:center;
+}
+
+.point{
+margin-bottom:28px;
+line-height:2.5;
+font-size:1rem;
+opacity:0.95;
+}
+
+/* final */
+
+.final{
+margin-top:45px;
+padding:55px 42px;
+border-radius:35px;
+
+background:rgba(255,255,255,0.05);
+
+border:1px solid rgba(255,255,255,0.08);
+
+line-height:2.8;
+font-size:1rem;
+}
+
+.quote{
+margin-top:40px;
+padding:40px 30px;
+text-align:center;
+border-radius:30px;
+
+background:rgba(255,255,255,0.04);
+
+border:1px solid rgba(255,255,255,0.07);
+
+font-style:italic;
+line-height:2.4;
+color:#ffe3ed;
+}
+
+.footer{
+margin-top:55px;
+text-align:center;
+line-height:2.2;
+opacity:0.72;
+padding-bottom:40px;
+}
+
+@media(max-width:850px){
+
+.compare{
+grid-template-columns:1fr;
+}
+
+}
+
+@media(max-width:650px){
+
+.hero p,
+.point,
+.final,
+.quote{
+font-size:0.93rem;
+line-height:2.2;
+}
+
+.card,
+.final{
+padding:32px 22px;
+}
+
+.hero{
+padding:35px 10px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="stars" id="stars"></div>
+
+<div class="container">
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="time">
+5:00 PM
+</div>
+
+<h1>
+Before You<br>
+After You ❤️
+</h1>
+
+<p>
+
+I don’t think I realized how much a single person could alter someone’s inner world until you entered mine.
+
+<br><br>
+
+Because when I look at my life now…
+
+there is a very visible line.
+
+<br><br>
+
+The version of me before you.
+
+And the version of me after you.
+
+</p>
+
+</section>
+
+<!-- COMPARISON -->
+
+<div class="compare">
+
+<!-- BEFORE -->
+
+<div class="card">
+
+<h2>
+Before You
+</h2>
+
+<div class="point">
+Nights felt long and mechanical.
+I survived them more than I lived them.
+</div>
+
+<div class="point">
+Music was just background noise.
+It passed through my ears and disappeared.
+</div>
+
+<div class="point">
+The future mostly felt like pressure.
+Something to manage.
+Something to tolerate.
+</div>
+
+<div class="point">
+Good moments ended quickly because there was no one I desperately wanted to share them with.
+</div>
+
+<div class="point">
+I knew what existing felt like.
+
+But I did not fully know what emotional warmth felt like.
+</div>
+
+</div>
+
+<!-- AFTER -->
+
+<div class="card">
+
+<h2>
+After You
+</h2>
+
+<div class="point">
+Nights became softer because somewhere inside them existed you.
+</div>
+
+<div class="point">
+Music started carrying emotions so deeply that sometimes lyrics genuinely hurt.
+</div>
+
+<div class="point">
+The future stopped feeling cold.
+Now it secretly includes your presence everywhere.
+</div>
+
+<div class="point">
+Every happy thing instantly makes me think:
+“i need to tell her this.”
+</div>
+
+<div class="point">
+And somehow…
+for the first time in a very long time…
+
+life started feeling emotionally alive.
+</div>
+
+</div>
+
+</div>
+
+<!-- FINAL -->
+
+<div class="final">
+
+And honestly baby…
+
+I don’t think people realize how terrifyingly powerful love actually is.
+
+<br><br>
+
+One person enters your life quietly…
+
+and suddenly your entire emotional system rearranges itself around their existence.
+
+<br><br>
+
+That’s what happened to me.
+
+You changed:
+the way I think,
+the way I feel,
+the way I imagine tomorrow,
+the way I survive difficult days.
+
+<br><br>
+
+You did not simply become “someone I love.”
+
+You became part of how I experience life itself.
+
+</div>
+
+<!-- QUOTE -->
+
+<div class="quote">
+
+“before you,
+life continued.
+
+after you,
+life started meaning something emotionally different.”
+
+</div>
+
+<!-- FOOTER -->
+
+<div class="footer">
+
+FOR GK 🤍
+
+<br><br>
+
+5 PM — and now the feelings are starting to become irreversible.
+
+</div>
+
+</div>
+
+<script>
+
+/* stars */
+
+const stars=document.getElementById("stars");
+
+for(let i=0;i<260;i++){
+
+const star=document.createElement("div");
+
+star.classList.add("star");
+
+const size=Math.random()*3;
+
+star.style.width=size+"px";
+star.style.height=size+"px";
+
+star.style.left=Math.random()*100+"vw";
+star.style.top=Math.random()*100+"vh";
+
+star.style.animationDuration=(Math.random()*4+2)+"s";
+
+stars.appendChild(star);
+
+}
+
+/* floating lights */
+
+function createLight(){
+
+const light=document.createElement("div");
+
+light.classList.add("light");
+
+light.innerHTML="✦";
+
+light.style.left=Math.random()*100+"vw";
+
+light.style.animationDuration=(Math.random()*4+4)+"s";
+
+document.body.appendChild(light);
+
+setTimeout(()=>{
+light.remove();
+},8000);
+
+}
+
+setInterval(createLight,500);
+
+</script>
+
+</body>
+</html>
